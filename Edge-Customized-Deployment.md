@@ -49,3 +49,5 @@ To install just the frontend but don't provision any Edge node yet
 ```
 # bash minione --edge packet --frontend --edge-packet-token [<token>] --edge-packet-project [<project>]
 ```
+
+**[Next Section »](Run-Virtual-Machine-over-CLI)**
