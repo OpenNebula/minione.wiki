@@ -8,7 +8,7 @@ In most cases, it's not necessary to specify anything and simply proceed with in
 
 If needed, the deployment customization is covered by next section "Advanced Installation".
 
-You have to choose between the KVM (default) or LXD evaluation environment. Run the following command under the privileged user **root** to get ready the all-in-one OpenNebula installation with default KVM hypervisor:
+You have to choose between the KVM (default), LXD or Edge evaluation environment. Run the following command under the privileged user **root** to get ready the all-in-one OpenNebula installation with default KVM hypervisor:
 
 ```
 bash minione
@@ -18,6 +18,12 @@ Or, for LXD environment:
 
 ```
 bash minione --lxd
+```
+
+Or, for Edge environment on Packet:
+
+```
+bash minione --edge packet --edge-packet-token [token] --edge-packet-project [project]
 ```
 
 Be patient, it should take only a few minutes to get the host prepared. Main deployment steps are logged on the terminal and at the end of a successful deployment, the miniONE tool provides a report with connection parameters and initial credentials. For example:
@@ -30,6 +36,20 @@ Sunstone (the webui) is running on:
 Use following to login:
   user: oneadmin
   password: t5mk2tvPCG
+```
+
+When running the Edge deployment you will see also similar report:
+
+```
+### Packet provisioned
+  ID NAME            CLUSTER   TVM      ALLOCATED_CPU      ALLOCATED_MEM STAT
+   0 147.75.84.183   PacketClu   0                  -                  - init
+
+To extend the setup by additional hypervisor on Packet run following command:
+./minione --edge packet --node --edge-packet-token [<token>] --edge-packet-project [<project>]
+
+To cleanup (delete resources in OpenNebula and Packet) run:
+oneprovision delete aeb1e3e0-09fd-426c-9ee5-13ee60daeee7 --cleanup
 ```
 
 Now, the all-in-one OpenNebula evaluation environment is ready.

@@ -11,7 +11,8 @@
 10. [Troubleshooting](Troubleshooting)
 
 **Advanced:**
-1. [Customized Deployment](Customized-Deployment)
-2. [Run Virtual Machine](Run-Virtual-Machine-over-CLI)
-3. [Marketplace](Marketplace-over-CLI)
-4. [Manage Cloud](Manage-Cloud-over-CLI)
+1. [KVM/LXD Customized Deployment](Customized-Deployment)
+2. [Edge Customized Deployment](Edge-Customized-Deployment)
+3. [Run Virtual Machine](Run-Virtual-Machine-over-CLI)
+4. [Marketplace](Marketplace-over-CLI)
+5. [Manage Cloud](Manage-Cloud-over-CLI)
