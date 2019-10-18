@@ -1,6 +1,6 @@
 The default deployment doesn't have to fit everyone, or even the required resources (bridge, IP range, port) can be already used by other services. To deal with these cases, the miniONE tool has several command line switches, which can adjust the deployment and configuration of particular parts.
 
-The most common command line switches (followed by their defaults) are:
+The most common command line switches (followed by their defaults):
 
 Parameter                               | Description
 ----------------------------------------|------------
@@ -13,6 +13,8 @@ Parameter                               | Description
 ``--password`` **RANDOM**               | Initial password for dedicated oneadmin user
 ``--vm-password`` **opennebula**        | Password to login VMs over integrated VNC
 ``--purge``                             | Uninstall OpenNebula and remove all traces.
+
+See more options related to edge cloud deployment in section [Edge Customized Deployment](Edge-Customized-Deployment).
 
 The host operating system is reconfigured to be able to run virtual machines on one's own dedicated network bridge with a non-clashing IP range. The OpenNebula internals are prepared to run your first virtual machine in just a single click. Additional host firewall configuration enables the IP Masquerade (NAT) to allow the virt. machines access to the public Internet services.
 
