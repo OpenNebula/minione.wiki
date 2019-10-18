@@ -76,4 +76,4 @@ Import Alpine Linux VM image (instead of default CentOS) and run Sunstone web UI
 # bash minione --marketapp-name 'Alpine Linux 3.8 - KVM' --sunstone-port 8080
 ```
 
-**[Next Section »](Run-Virtual-Machine-over-CLI)**
+**[Next Section »](Edge-Customized-Deployment)**
