@@ -2,7 +2,8 @@ Requirements may differ for various types of evaluation environments which you m
 
 ## Virtual Machines (KVM)
 
-Min. requirements for env. with virtual machines:
+For KVM evaluation on a dedicated physical server for the front-end and one KVM hypervisor node the minimal requirements are:
+
 - x86-64 Intel or AMD processor with **virt. capabilities**
 - physical host or virtual machine supporting the nested virtualization
 - 4 GiB memory
@@ -11,7 +12,7 @@ Min. requirements for env. with virtual machines:
 
 ## System Containers (LXD)
 
-Min. requirements for env. with system containers:
+For LXD evaluation on a dedicated physical server or virtual machine for the front-end and one LXD hypervisor node the minimal requirements are:
 
 - x86-64 Intel or AMD processor
 - physical host or virtual machine
@@ -20,6 +21,9 @@ Min. requirements for env. with system containers:
 - operating system: Ubuntu 18.04
 
 ## Edge deployment + KVM on Packet
+
+For Edge evaluation on a dedicated physical server or virtual machine for the front-end and one remote Packet edge physical server for one KVM hypervisor node the minimal requirements are:
+
 - for the frontend
 	- x86-64 Intel or AMD processor
 	- physical host or virtual machine
