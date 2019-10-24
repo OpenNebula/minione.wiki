@@ -1,6 +1,8 @@
 Requirements may differ for various types of evaluation environments which you may deploy. In all cases, the provided host should have a fresh default installation of required operating system with latest updates and without any customizations.
 
 ## Virtual Machines (KVM)
+[[images/minione-kvm.png]]
+
 
 For KVM evaluation on a dedicated physical server for the front-end and one KVM hypervisor node the minimal requirements are:
 
@@ -11,6 +13,7 @@ For KVM evaluation on a dedicated physical server for the front-end and one KVM 
 - operating system: CentOS 7, Debian 9, Ubuntu 16.04 or 18.04
 
 ## System Containers (LXD)
+[[images/minione-lxd.png]]
 
 For LXD evaluation on a dedicated physical server or virtual machine for the front-end and one LXD hypervisor node the minimal requirements are:
 
@@ -21,6 +24,7 @@ For LXD evaluation on a dedicated physical server or virtual machine for the fro
 - operating system: Ubuntu 18.04
 
 ## Edge deployment + KVM on Packet
+[[images/minione-packet.png]]
 
 For Edge evaluation on a dedicated physical server or virtual machine for the front-end and one remote Packet edge physical server for one KVM hypervisor node the minimal requirements are:
 
