@@ -1,10 +1,10 @@
 Requirements may differ for various types of evaluation environments which you may deploy. In all cases, the provided host should have a fresh default installation of required operating system with latest updates and without any customizations.
 
-## Virtual Machines (KVM)
+## OpenNebula Cluster with a Single KVM Node
 [[images/minione-kvm.png]]
 
 
-For KVM evaluation on a dedicated physical server for the front-end and one KVM hypervisor node the minimal requirements are:
+For KVM evaluation on a dedicated physical server for both the front-end and one KVM hypervisor node the minimal requirements are:
 
 - x86-64 Intel or AMD processor with **virt. capabilities**
 - physical host or virtual machine supporting the nested virtualization
@@ -12,10 +12,10 @@ For KVM evaluation on a dedicated physical server for the front-end and one KVM 
 - 20 GiB free disk space
 - operating system: CentOS 7, Debian 9, Ubuntu 16.04 or 18.04
 
-## System Containers (LXD)
+##  OpenNebula Cluster with a Single LXD Node
 [[images/minione-lxd.png]]
 
-For LXD evaluation on a dedicated physical server or virtual machine for the front-end and one LXD hypervisor node the minimal requirements are:
+For LXD evaluation on a dedicated physical server or virtual machine for both the front-end and one LXD hypervisor node the minimal requirements are:
 
 - x86-64 Intel or AMD processor
 - physical host or virtual machine
@@ -23,7 +23,7 @@ For LXD evaluation on a dedicated physical server or virtual machine for the fro
 - 20 GiB free disk space
 - operating system: Ubuntu 18.04
 
-## Edge deployment + KVM on Packet
+## OpenNebula Cluster with a Single KVM Edge Node
 [[images/minione-packet.png]]
 
 For Edge evaluation on a dedicated physical server or virtual machine for the front-end and one remote Packet edge physical server for one KVM hypervisor node the minimal requirements are:
